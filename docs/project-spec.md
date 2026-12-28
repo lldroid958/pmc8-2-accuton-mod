@@ -22,6 +22,8 @@ Modification of a **PMC8-2** studio monitor with:
 
 ## 3. Driver Specifications
 
+> For a side-by-side comparison and engineering trade-off analysis against the stock PMC8-2 drivers, see [driver-comparison.md](driver-comparison.md).
+
 ### 3.1 HF — Accuton C25-4-158 (1" CELL Ceramic Tweeter)
 - **Type:** 1" (25 mm) ultra-hard ceramic dome, CELL concept
 - **Mounting Geometry:** Flangeless straight machined aluminum cylinder; clamps from behind into a precision-bored throat

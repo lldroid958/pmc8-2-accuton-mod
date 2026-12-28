@@ -2,7 +2,7 @@
 
 Custom modification of the **PMC8-2** studio monitor featuring Accuton ceramic drivers, a custom CNC-machined aluminum dual-waveguide front plate, and a fiberglass-wrapped cabinet.
 
-> **Docs:** See [project-spec.md](docs/project-spec.md), [performance-goals.md](docs/performance-goals.md), [perceptual-transparency.md](docs/perceptual-transparency.md), [verification-plan.md](docs/verification-plan.md), and [development-pipeline.md](docs/development-pipeline.md).
+> **Docs:** See [project-spec.md](docs/project-spec.md), [driver-comparison.md](docs/driver-comparison.md), [performance-goals.md](docs/performance-goals.md), [perceptual-transparency.md](docs/perceptual-transparency.md), [verification-plan.md](docs/verification-plan.md), and [development-pipeline.md](docs/development-pipeline.md).
 
 ## Hardware & Driver Specification
 
@@ -27,6 +27,7 @@ pmc8-2-accuton-mod/
 ├── docs/
 │   ├── assets/                   # Concept renders and visual references
 │   ├── development-pipeline.md   # 7-stage build, simulation & verification workflow
+│   ├── driver-comparison.md      # Accuton CELL vs. stock PMC8-2 driver & trade-off analysis
 │   ├── perceptual-transparency.md # Temporal, Spatial, Integration & Perceptual benchmarks
 │   ├── performance-goals.md      # Separation/spaciousness philosophy & A01-A09 targets
 │   ├── project-spec.md           # Detailed driver, mechanical, and cabinet specifications
