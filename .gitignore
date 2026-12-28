@@ -1,0 +1,22 @@
+# CAD heavy exports & meshes
+cad/exports/*.step
+cad/exports/*.stp
+cad/exports/*.stl
+cad/exports/*.obj
+cad/exports/*.3mf
+
+# Simulation caches & outputs
+sim/**/*.vtk
+sim/**/*.vtu
+sim/**/*.msh
+sim/**/results/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
